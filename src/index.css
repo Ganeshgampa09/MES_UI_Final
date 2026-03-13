@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 270 70% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 215 25% 25%;
+
+    --muted: 210 30% 94%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 270 70% 93%;
+    --accent-foreground: 270 70% 40%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 270 70% 65%;
+
+    --radius: 0.5rem;
+
+    /* Status colors */
+    --status-success: 142 76% 36%;
+    --status-success-foreground: 0 0% 100%;
+    --status-warning: 38 92% 50%;
+    --status-warning-foreground: 0 0% 0%;
+    --status-critical: 0 84% 60%;
+    --status-critical-foreground: 0 0% 100%;
+    --status-info: 270 70% 65%;
+    --status-info-foreground: 0 0% 100%;
+
+    /* Chart colors */
+    --chart-1: 270 70% 65%;
+    --chart-2: 142 76% 36%;
+    --chart-3: 38 92% 50%;
+    --chart-4: 0 84% 60%;
+    --chart-5: 200 91% 45%;
+
+    /* Sidebar - light white background as per image */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 25% 20%;
+    --sidebar-primary: 270 70% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 70% 88%;
+    --sidebar-accent-foreground: 270 70% 30%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 270 70% 65%;
+  }
+
+  .dark {
+    --background: 215 25% 9%;
+    --foreground: 210 20% 95%;
+
+    --card: 215 25% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 215 25% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 270 70% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 270 70% 25%;
+    --accent-foreground: 270 70% 85%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 270 70% 65%;
+
+    /* Status colors - dark mode */
+    --status-success: 142 76% 42%;
+    --status-success-foreground: 0 0% 100%;
+    --status-warning: 38 92% 55%;
+    --status-warning-foreground: 0 0% 0%;
+    --status-critical: 0 84% 55%;
+    --status-critical-foreground: 0 0% 100%;
+    --status-info: 270 70% 65%;
+    --status-info-foreground: 0 0% 100%;
+
+    /* Chart colors - dark mode */
+    --chart-1: 270 70% 65%;
+    --chart-2: 142 76% 42%;
+    --chart-3: 38 92% 55%;
+    --chart-4: 0 84% 55%;
+    --chart-5: 200 91% 55%;
+
+    /* Sidebar - dark mode */
+    --sidebar-background: 215 25% 8%;
+    --sidebar-foreground: 210 20% 90%;
+    --sidebar-primary: 270 70% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 70% 20%;
+    --sidebar-accent-foreground: 270 70% 90%;
+    --sidebar-border: 215 25% 18%;
+    --sidebar-ring: 270 70% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
